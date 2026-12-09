@@ -53,5 +53,5 @@
 
 - 小组件扩展以 `_NSExtensionMain` 作为入口（见 `Package.swift` 的链接参数）。少了它，系统读取小组件列表时扩展会立刻退出，小组件列表里就找不到它。
 - 翻页按钮用的 App Intents 元数据由 `tools/make-intents-metadata.py` 生成。在 `MonthIntents.swift` 里增删或改名意图后，要同步修改这个脚本。
-- 应用图标由 `tools/make-icon.swift` 绘制，`tools/make-icns.sh` 打包成 `Resources/AppIcon.icns`。
+- 应用图标源文件位于 `Resources/`（`calendar-widget-icon.svg`、`calendar-widget-symbol.svg`、`AppIcon-1024.png`、`AppIcon.iconset/`），由 `tools/make-icns.sh` 打包成 `Resources/AppIcon.icns`。
 - 项目目录移动后，先删除 `.build` 再构建，否则会报模块缓存路径不一致。

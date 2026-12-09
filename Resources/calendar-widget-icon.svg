@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">日历小组件方案 A — 月窗历页（图标）</title>
+  <path fill="#FAF7F2" d="M 56.0 0.0 H 200.0 A 56 56 0 0 1 256.0 56.0 V 200.0 A 56 56 0 0 1 200.0 256.0 H 56.0 A 56 56 0 0 1 0.0 200.0 V 56.0 A 56 56 0 0 1 56.0 0.0 Z"/>
+  <path fill="#E03E36" d="M 56.0 0.0 H 200.0 A 56 56 0 0 1 256.0 56.0 V 76.0 H 0.0 V 56.0 A 56 56 0 0 1 56.0 0.0 Z"/>
+  <path fill="#1C2434" d="M 167.3 183.6 A 52 52 0 1 1 132.6 111.5 A 40 40 0 1 0 167.3 183.6 Z"/>
+  <circle cx="164" cy="148" r="16" fill="#E03E36"/>
+</svg>
